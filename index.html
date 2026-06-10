@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Ngawi Mania | Sekolah Vokasi Modern</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        jakarta: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html{
+            scroll-behavior:smooth;
+        }
+
+        body{
+            font-family:'Plus Jakarta Sans',sans-serif;
+            background:#020617;
+        }
+
+        .glass{
+            backdrop-filter: blur(12px);
+            background: rgba(15,23,42,0.65);
+        }
+
+        .glow-btn{
+            box-shadow:0 0 20px rgba(139,92,246,.25);
+        }
+
+        .premium-card:hover{
+            transform:translateY(-6px);
+        }
+
+        .hero-overlay{
+            background:
+            linear-gradient(
+                135deg,
+                rgba(2,6,23,.95),
+                rgba(30,41,59,.80),
+                rgba(69,10,10,.65)
+            );
+        }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-200">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="fixed top-0 left-0 w-full z-50 border-b border-slate-800 glass">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+            <a href="#" class="font-extrabold text-xl text-white">
+                SMK <span class="text-violet-400">Ngawi Mania</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm">
+                <a href="#hero" class="hover:text-violet-400 transition-all duration-300">Beranda</a>
+                <a href="#jurusan" class="hover:text-violet-400 transition-all duration-300">Jurusan</a>
+                <a href="#fasilitas" class="hover:text-violet-400 transition-all duration-300">Fasilitas</a>
+                <a href="#kontak" class="hover:text-violet-400 transition-all duration-300">Kontak</a>
+            </div>
+
+            <a href="#kontak"
+                class="px-5 py-2 border border-violet-500 rounded-xl text-sm font-semibold hover:bg-violet-600 hover:border-violet-600 transition-all duration-300 glow-btn">
+                Pendaftaran PPDB
+            </a>
+
+        </div>
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="hero" class="relative min-h-screen flex items-center">
+
+        <div class="absolute inset-0">
+            <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80"
+                class="w-full h-full object-cover"
+                alt="Hero">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-6 w-full">
+            <div class="max-w-3xl">
+
+                <span class="inline-flex px-4 py-2 rounded-full border border-violet-500/40 bg-violet-500/10 text-violet-300 text-sm mb-6">
+                    Pendidikan Vokasi Berbasis Teknologi
+                </span>
+
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight text-white">
+                    Menyiapkan Talenta Industri yang Siap Kerja, Siap Berkarya, dan Siap Berkompetisi.
+                </h1>
+
+                <p class="mt-6 text-lg text-slate-300 leading-relaxed">
+                    SMK Ngawi Mania menghadirkan pembelajaran vokasi modern dengan fokus pada teknologi,
+                    keterampilan industri, serta pengembangan karakter profesional untuk menghadapi dunia kerja yang terus berkembang.
+                </p>
+
+                <div class="flex flex-wrap gap-4 mt-8">
+                    <a href="#jurusan"
+                        class="px-6 py-3 bg-violet-600 hover:bg-violet-500 rounded-xl font-semibold transition-all duration-300">
+                        Lihat Jurusan
+                    </a>
+
+                    <a href="#fasilitas"
+                        class="px-6 py-3 border border-slate-600 hover:border-violet-500 rounded-xl font-semibold transition-all duration-300">
+                        Jelajahi Fasilitas
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ================= JURUSAN ================= -->
+    <section id="jurusan" class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center mb-14">
+                <h2 class="text-4xl font-bold text-white">
+                    Struktur Jurusan
+                </h2>
+                <p class="mt-4 text-slate-400">
+                    Program keahlian yang dirancang mengikuti kebutuhan industri dan perkembangan teknologi.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-10">
+
+                <div class="premium-card bg-gradient-to-br from-blue-950 to-slate-900 border border-violet-500/40 rounded-3xl p-8 transition-all duration-300">
+                    <span class="bg-violet-600 text-white text-xs px-3 py-1 rounded-full">
+                        Jurusan Unggulan
+                    </span>
+                    <h3 class="mt-5 text-3xl font-bold text-white">
+                        RPL
+                    </h3>
+                    <p class="text-violet-300 mt-2">
+                        Rekayasa Perangkat Lunak
+                    </p>
+                    <p class="mt-4 text-slate-400">
+                        Fokus pada pengembangan aplikasi, website, sistem informasi, UI/UX, dan teknologi perangkat lunak modern.
+                    </p>
+                </div>
+
+                <div class="premium-card bg-gradient-to-br from-red-950 to-slate-900 border border-violet-500/40 rounded-3xl p-8 transition-all duration-300">
+                    <span class="bg-violet-600 text-white text-xs px-3 py-1 rounded-full">
+                        Jurusan Unggulan
+                    </span>
+                    <h3 class="mt-5 text-3xl font-bold text-white">
+                        TKJ
+                    </h3>
+                    <p class="text-violet-300 mt-2">
+                        Teknik Komputer Jaringan
+                    </p>
+                    <p class="mt-4 text-slate-400">
+                        Mempelajari jaringan komputer, administrasi server, keamanan sistem, dan infrastruktur digital.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+                    <span class="text-xs text-red-300">Jurusan Populer</span>
+                    <h3 class="text-xl font-bold mt-2">TKR</h3>
+                    <p class="text-slate-400 mt-3">
+                        Teknik Kendaraan Ringan.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+                    <span class="text-xs text-red-300">Jurusan Populer</span>
+                    <h3 class="text-xl font-bold mt-2">TSM</h3>
+                    <p class="text-slate-400 mt-3">
+                        Teknik Sepeda Motor.
+                    </p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+                    <span class="text-xs text-red-300">Jurusan Populer</span>
+                    <h3 class="text-xl font-bold mt-2">MP</h3>
+                    <p class="text-slate-400 mt-3">
+                        Manajemen Perkantoran.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= FASILITAS ================= -->
+    <section id="fasilitas" class="py-24 bg-slate-900/40">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center mb-14">
+                <h2 class="text-4xl font-bold text-white">
+                    Tur Fasilitas Eksklusif
+                </h2>
+                <p class="text-slate-400 mt-4">
+                    Lingkungan belajar yang dirancang untuk mendukung produktivitas dan pengalaman praktik terbaik.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg">RPS</h3>
+                        <p class="text-slate-400 text-sm mt-2">Ruang Praktik Siswa modern.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg">LAB TKJ</h3>
+                        <p class="text-slate-400 text-sm mt-2">Jaringan dan server.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg">LAB RPL</h3>
+                        <p class="text-slate-400 text-sm mt-2">Software development lab.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80" class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg">LAB MP</h3>
+                        <p class="text-slate-400 text-sm mt-2">Administrasi perkantoran.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80" class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg">Workshop TKR</h3>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80" class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg">Workshop TSM</h3>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=900&q=80" class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg">Masjid Sekolah</h3>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=80" class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg">Perpustakaan Digital</h3>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= KONTAK ================= -->
+    <section id="kontak" class="py-24">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid lg:grid-cols-2 gap-12">
+
+                <div>
+                    <h2 class="text-4xl font-bold text-white">
+                        Hubungi Kami
+                    </h2>
+
+                    <p class="mt-5 text-slate-400">
+                        Informasi pendaftaran, konsultasi jurusan, dan kunjungan sekolah dapat dilakukan melalui kontak berikut.
+                    </p>
+
+                    <div class="mt-8 space-y-4 text-slate-300">
+                        <p><i class="fa-solid fa-location-dot text-violet-400 mr-3"></i>Ngawi, Jawa Timur</p>
+                        <p><i class="fa-solid fa-phone text-violet-400 mr-3"></i>+62 812 3456 7890</p>
+                        <p><i class="fa-solid fa-envelope text-violet-400 mr-3"></i>info@smkngawimania.sch.id</p>
+                    </div>
+                </div>
+
+                <form class="bg-slate-900 border border-slate-800 rounded-3xl p-8">
+                    <div class="space-y-5">
+
+                        <input
+                            type="text"
+                            placeholder="Nama Lengkap"
+                            class="w-full bg-slate-950 border border-slate-700 rounded-xl p-4 outline-none focus:border-violet-500">
+
+                        <input
+                            type="email"
+                            placeholder="Email"
+                            class="w-full bg-slate-950 border border-slate-700 rounded-xl p-4 outline-none focus:border-violet-500">
+
+                        <textarea
+                            rows="5"
+                            placeholder="Pesan"
+                            class="w-full bg-slate-950 border border-slate-700 rounded-xl p-4 outline-none focus:border-violet-500"></textarea>
+
+                        <button
+                            type="submit"
+                            class="w-full bg-violet-600 hover:bg-violet-500 rounded-xl py-4 font-semibold transition-all duration-300">
+                            Kirim Pesan
+                        </button>
+
+                    </div>
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="border-t border-slate-800 py-16">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+                <div>
+                    <h3 class="font-bold text-white mb-4">Tentang Sekolah</h3>
+                    <p class="text-slate-400 text-sm">
+                        Sekolah vokasi modern yang berorientasi pada teknologi, industri, dan pengembangan kompetensi peserta didik.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-bold text-white mb-4">Link Cepat</h3>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li>Beranda</li>
+                        <li>Jurusan</li>
+                        <li>Fasilitas</li>
+                        <li>PPDB</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-bold text-white mb-4">Jurusan</h3>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li>RPL</li>
+                        <li>TKJ</li>
+                        <li>TKR</li>
+                        <li>TSM</li>
+                        <li>MP</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-bold text-white mb-4">Sosial Media</h3>
+
+                    <div class="flex gap-4 text-xl">
+                        <a href="#" class="hover:text-violet-400 transition-all duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="#" class="hover:text-violet-400 transition-all duration-300">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+
+                        <a href="#" class="hover:text-violet-400 transition-all duration-300">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+
+                        <a href="#" class="hover:text-violet-400 transition-all duration-300">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="border-t border-slate-800 mt-12 pt-8 text-center text-slate-500 text-sm">
+                © 2026 SMK Ngawi Mania. All Rights Reserved.
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
